@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            text-align: center;
+            padding-top: 80px;
+        }
+        .box {
+            background: white;
+            width: 450px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #2c3e50; }
+        .result {
+            font-size: 20px;
+            margin: 20px 0;
+            color: #c0392b;
+            font-weight: bold;
+        }
+        a {
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: #2980b9;
+            color: white;
+            border-radius: 5px;
+        }
+        a:hover { background-color: #1f6690; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Prediction Result</h1>
+
+    <div class="result">
+        {{ prediction }}
+    </div>
+
+    <a href="/">Check Another Image</a>
+</div>
+
+</body>
+</html>

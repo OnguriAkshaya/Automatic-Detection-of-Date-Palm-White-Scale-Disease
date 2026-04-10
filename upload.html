@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>White Scale Disease Detection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            text-align: center;
+            padding-top: 80px;
+        }
+        .box {
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #2c3e50; }
+        input[type="file"] { margin: 15px 0; }
+        button {
+            padding: 10px 20px;
+            background-color: #27ae60;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover { background-color: #219150; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>White Scale Disease Detection</h1>
+    <p>Upload a leaf image to check disease level</p>
+
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <input type="file" name="image" required>
+        <br>
+        <button type="submit">Predict Disease</button>
+    </form>
+</div>
+
+</body>
+</html>
